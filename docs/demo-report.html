@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SEO audit: http://localhost:8001/</title>
+<style>
+:root { --bg:#f6f6f4; --s:#fff; --b:#e3e3df; --t:#191919; --t2:#666; --err:#c92a2a; --warn:#b26a00; --note:#257de0; --good:#008a17; }
+@media (prefers-color-scheme: dark) { :root { --bg:#111; --s:#191919; --b:#2c2c2c; --t:#efefef; --t2:#9c9c9c; --err:#eb6263; --warn:#d28e05; --note:#338ced; --good:#0aac23; } }
+* { box-sizing:border-box; }
+body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--t); line-height:1.5; }
+.wrap { max-width:1080px; margin:0 auto; padding:24px 20px 48px; }
+h1 { font-size:1.6rem; margin:0; } h2 { font-size:1.15rem; margin:0 0 10px; }
+.sub { color:var(--t2); margin:2px 0 20px; }
+.cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin-bottom:20px; }
+.card { background:var(--s); border:1px solid var(--b); border-radius:10px; padding:14px 16px; }
+.card .l { color:var(--t2); font-size:.85rem; } .card .v { font-size:1.7rem; font-weight:650; font-variant-numeric:tabular-nums; }
+.panel { background:var(--s); border:1px solid var(--b); border-radius:10px; padding:18px 20px; margin-bottom:20px; }
+.score { display:flex; align-items:center; gap:18px; }
+.ring { width:86px; height:86px; }
+.ring text { font-size:26px; font-weight:700; fill:var(--t); }
+.sev { display:inline-block; font-size:.75rem; font-weight:650; padding:1px 8px; border-radius:999px; border:1px solid currentColor; text-transform:uppercase; letter-spacing:.03em; }
+.sev.error { color:var(--err); } .sev.warning { color:var(--warn); } .sev.notice { color:var(--note); }
+table { width:100%; border-collapse:collapse; font-size:.92rem; }
+th,td { text-align:left; padding:8px; border-bottom:1px solid var(--b); vertical-align:top; }
+th { color:var(--t2); font-size:.8rem; font-weight:600; }
+td.n { text-align:right; font-variant-numeric:tabular-nums; }
+details { border-top:1px solid var(--b); padding:10px 0; }
+details:first-of-type { border-top:none; }
+summary { cursor:pointer; display:flex; gap:10px; align-items:baseline; flex-wrap:wrap; }
+summary .t { font-weight:600; } summary .c { color:var(--t2); margin-left:auto; font-variant-numeric:tabular-nums; }
+.why { margin:8px 0 4px; } .fix { margin:0 0 8px; color:var(--t2); }
+.urls { font-size:.85rem; margin:0; padding-left:18px; color:var(--t2); word-break:break-all; }
+.urls b { color:var(--t); font-weight:500; }
+ol.fixes { margin:0; padding-left:20px; } ol.fixes li { margin:4px 0; }
+.bar { height:8px; border-radius:4px; background:var(--b); overflow:hidden; } .bar span { display:block; height:100%; }
+footer { color:var(--t2); font-size:.85rem; }
+a { color:var(--note); }
+</style>
+</head>
+<body><div class="wrap">
+<h1>SEO audit</h1>
+<p class="sub"><a href="http://localhost:8001/">http://localhost:8001/</a> · 12 pages crawled · 2026-12-21 13:50 UTC</p>
+
+<div class="panel score">
+  <svg class="ring" viewBox="0 0 100 100" role="img" aria-label="Site score 89 out of 100">
+    <circle cx="50" cy="50" r="42" fill="none" stroke="var(--b)" stroke-width="10"/>
+    <circle cx="50" cy="50" r="42" fill="none" stroke="var(--good)" stroke-width="10" stroke-linecap="round"
+      stroke-dasharray="234.9 263.9" transform="rotate(-90 50 50)"/>
+    <text x="50" y="59" text-anchor="middle">89</text>
+  </svg>
+  <div>
+    <h2 style="margin:0">Site health score: 89 / 100</h2>
+    <div class="sub" style="margin:0">Average of every page's score. A page starts at 100 and loses 15 points per error, 5 per warning and 1 per notice.</div>
+  </div>
+</div>
+
+<div class="cards">
+  <div class="card"><div class="l">Pages crawled</div><div class="v">12</div></div>
+  <div class="card"><div class="l"><span class="sev error">Errors</span></div><div class="v">4</div></div>
+  <div class="card"><div class="l"><span class="sev warning">Warnings</span></div><div class="v">14</div></div>
+  <div class="card"><div class="l"><span class="sev notice">Notices</span></div><div class="v">10</div></div>
+  
+</div>
+
+
+<div class="panel">
+  <h2>Fix these first</h2>
+  <ol class="fixes">
+  
+    <li><span class="sev error">error</span> <b>Links to a broken page</b> on 1 page. Update or remove the link.</li>
+  
+    <li><span class="sev error">error</span> <b>Page returns an error</b> on 1 page. Restore the page, or redirect (301) it to the closest live page and update links to it.</li>
+  
+    <li><span class="sev error">error</span> <b>Missing page title</b> on 1 page. Add a unique &lt;title&gt; of 30-60 characters that names the page&#39;s topic and the brand.</li>
+  
+    <li><span class="sev error">error</span> <b>No H1 heading</b> on 1 page. Add one H1 that matches the page&#39;s main topic.</li>
+  
+    <li><span class="sev warning">warning</span> <b>Meta description used on more than one page</b> on 5 pages. Write a unique description per page.</li>
+  
+  </ol>
+</div>
+
+
+<div class="panel">
+  <h2>All issues</h2>
+  
+  <details open>
+    <summary><span class="sev error">error</span><span class="t">Links to a broken page</span><span class="c">1 page</span></summary>
+    <p class="why"><b>Why it matters:</b> Broken links frustrate visitors and tell search engines the site is poorly maintained.</p>
+    <p class="fix"><b>How to fix:</b> Update or remove the link.</p>
+    <ul class="urls"><li><b>http://localhost:8001/</b> · http://localhost:8001/old-menu</li>
+    </ul>
+  </details>
+  
+  <details open>
+    <summary><span class="sev error">error</span><span class="t">Page returns an error</span><span class="c">1 page</span></summary>
+    <p class="why"><b>Why it matters:</b> Visitors and search engines hit a dead end, and links pointing here waste their value.</p>
+    <p class="fix"><b>How to fix:</b> Restore the page, or redirect (301) it to the closest live page and update links to it.</p>
+    <ul class="urls"><li><b>http://localhost:8001/old-menu</b> · HTTP 404</li>
+    </ul>
+  </details>
+  
+  <details open>
+    <summary><span class="sev error">error</span><span class="t">Missing page title</span><span class="c">1 page</span></summary>
+    <p class="why"><b>Why it matters:</b> The title is the blue headline in Google results. Without one Google makes one up.</p>
+    <p class="fix"><b>How to fix:</b> Add a unique &lt;title&gt; of 30-60 characters that names the page&#39;s topic and the brand.</p>
+    <ul class="urls"><li><b>http://localhost:8001/blog/2019-christmas-hours</b></li>
+    </ul>
+  </details>
+  
+  <details open>
+    <summary><span class="sev error">error</span><span class="t">No H1 heading</span><span class="c">1 page</span></summary>
+    <p class="why"><b>Why it matters:</b> The H1 tells readers and search engines what the page is about.</p>
+    <p class="fix"><b>How to fix:</b> Add one H1 that matches the page&#39;s main topic.</p>
+    <ul class="urls"><li><b>http://localhost:8001/blog/2019-christmas-hours</b></li>
+    </ul>
+  </details>
+  
+  <details>
+    <summary><span class="sev warning">warning</span><span class="t">Meta description used on more than one page</span><span class="c">5 pages</span></summary>
+    <p class="why"><b>Why it matters:</b> Identical snippets make results look interchangeable.</p>
+    <p class="fix"><b>How to fix:</b> Write a unique description per page.</p>
+    <ul class="urls"><li><b>http://localhost:8001/</b> · shared with 4 other page(s)</li><li><b>http://localhost:8001/shop</b> · shared with 4 other page(s)</li><li><b>http://localhost:8001/blog</b> · shared with 4 other page(s)</li><li><b>http://localhost:8001/about</b> · shared with 4 other page(s)</li><li><b>http://localhost:8001/shop/house-blend</b> · shared with 4 other page(s)</li>
+    </ul>
+  </details>
+  
+  <details>
+    <summary><span class="sev warning">warning</span><span class="t">Missing meta description</span><span class="c">2 pages</span></summary>
+    <p class="why"><b>Why it matters:</b> Google shows a random snippet instead of your pitch, which usually lowers click-through.</p>
+    <p class="fix"><b>How to fix:</b> Write a 70-160 character summary with a reason to click.</p>
+    <ul class="urls"><li><b>http://localhost:8001/contact</b></li><li><b>http://localhost:8001/blog/2019-christmas-hours</b></li>
+    </ul>
+  </details>
+  
+  <details>
+    <summary><span class="sev warning">warning</span><span class="t">Images without alt text</span><span class="c">1 page</span></summary>
+    <p class="why"><b>Why it matters:</b> Alt text is how images show up in image search and how blind visitors know what&#39;s there.</p>
+    <p class="fix"><b>How to fix:</b> Describe each meaningful image in a short alt attribute.</p>
+    <ul class="urls"><li><b>http://localhost:8001/shop</b> · 2 image(s)</li>
+    </ul>
+  </details>
+  
+  <details>
+    <summary><span class="sev warning">warning</span><span class="t">Page is set to noindex</span><span class="c">1 page</span></summary>
+    <p class="why"><b>Why it matters:</b> Search engines are told not to show this page at all.</p>
+    <p class="fix"><b>How to fix:</b> Remove the noindex tag if the page should get search traffic.</p>
+    <ul class="urls"><li><b>http://localhost:8001/subscriptions</b></li>
+    </ul>
+  </details>
+  
+  <details>
+    <summary><span class="sev warning">warning</span><span class="t">Not set up for mobile (no viewport tag)</span><span class="c">1 page</span></summary>
+    <p class="why"><b>Why it matters:</b> Google ranks the mobile version of a page. Without a viewport tag it renders as a tiny desktop page.</p>
+    <p class="fix"><b>How to fix:</b> Add &lt;meta name=&#34;viewport&#34; content=&#34;width=device-width, initial-scale=1&#34;&gt;.</p>
+    <ul class="urls"><li><b>http://localhost:8001/about</b></li>
+    </ul>
+  </details>
+  
+  <details>
+    <summary><span class="sev warning">warning</span><span class="t">More than one H1 heading</span><span class="c">1 page</span></summary>
+    <p class="why"><b>Why it matters:</b> Blurs what the page&#39;s main topic is.</p>
+    <p class="fix"><b>How to fix:</b> Keep one H1 and turn the others into H2s.</p>
+    <ul class="urls"><li><b>http://localhost:8001/shop/house-blend</b> · 2 H1s</li>
+    </ul>
+  </details>
+  
+  <details>
+    <summary><span class="sev warning">warning</span><span class="t">Title too long (over 60 characters)</span><span class="c">1 page</span></summary>
+    <p class="why"><b>Why it matters:</b> Google cuts it off with &#34;...&#34;, often hiding the most persuasive words.</p>
+    <p class="fix"><b>How to fix:</b> Shorten it and put the main keyword first.</p>
+    <ul class="urls"><li><b>http://localhost:8001/shop/decaf</b> · 82 characters</li>
+    </ul>
+  </details>
+  
+  <details>
+    <summary><span class="sev warning">warning</span><span class="t">Redirect chain (more than one hop)</span><span class="c">1 page</span></summary>
+    <p class="why"><b>Why it matters:</b> Each hop slows the page and leaks some ranking value.</p>
+    <p class="fix"><b>How to fix:</b> Point the link straight at the final URL.</p>
+    <ul class="urls"><li><b>http://localhost:8001/press</b> · http://localhost:8001/press → http://localhost:8001/news → http://localhost:8001/about</li>
+    </ul>
+  </details>
+  
+  <details>
+    <summary><span class="sev warning">warning</span><span class="t">No sitemap.xml</span><span class="c">1 page</span></summary>
+    <p class="why"><b>Why it matters:</b> A sitemap helps search engines find every page, especially new ones.</p>
+    <p class="fix"><b>How to fix:</b> Generate a sitemap.xml and submit it in Google Search Console.</p>
+    <ul class="urls"><li><b>http://localhost:8001/</b></li>
+    </ul>
+  </details>
+  
+  <details>
+    <summary><span class="sev notice">notice</span><span class="t">Title too short (under 30 characters)</span><span class="c">2 pages</span></summary>
+    <p class="why"><b>Why it matters:</b> A wasted chance to tell searchers what the page offers.</p>
+    <p class="fix"><b>How to fix:</b> Add the benefit or the brand name.</p>
+    <ul class="urls"><li><b>http://localhost:8001/blog</b> · 28 characters</li><li><b>http://localhost:8001/shop/house-blend</b> · 11 characters</li>
+    </ul>
+  </details>
+  
+  <details>
+    <summary><span class="sev notice">notice</span><span class="t">Thin content (under 250 words)</span><span class="c">2 pages</span></summary>
+    <p class="why"><b>Why it matters:</b> Pages with little text rarely rank for anything.</p>
+    <p class="fix"><b>How to fix:</b> Expand the page with useful detail, or merge it into a stronger page.</p>
+    <ul class="urls"><li><b>http://localhost:8001/contact</b> · 12 words</li><li><b>http://localhost:8001/blog/2019-christmas-hours</b> · 8 words</li>
+    </ul>
+  </details>
+  
+  <details>
+    <summary><span class="sev notice">notice</span><span class="t">No language declared</span><span class="c">1 page</span></summary>
+    <p class="why"><b>Why it matters:</b> Helps search engines serve the page to the right country and language.</p>
+    <p class="fix"><b>How to fix:</b> Add lang=&#34;en&#34; (or the right language) to the &lt;html&gt; tag.</p>
+    <ul class="urls"><li><b>http://localhost:8001/about</b></li>
+    </ul>
+  </details>
+  
+  <details>
+    <summary><span class="sev notice">notice</span><span class="t">Canonical points to a different URL</span><span class="c">1 page</span></summary>
+    <p class="why"><b>Why it matters:</b> Search engines are told to rank another URL instead of this one. Fine if intended.</p>
+    <p class="fix"><b>How to fix:</b> Check that this is deliberate.</p>
+    <ul class="urls"><li><b>http://localhost:8001/contact</b> · → /</li>
+    </ul>
+  </details>
+  
+  <details>
+    <summary><span class="sev notice">notice</span><span class="t">Heading levels skipped (e.g. H2 to H4)</span><span class="c">1 page</span></summary>
+    <p class="why"><b>Why it matters:</b> Makes the page harder to scan and harder for screen readers.</p>
+    <p class="fix"><b>How to fix:</b> Use heading levels in order.</p>
+    <ul class="urls"><li><b>http://localhost:8001/shop/house-blend</b> · H2 → H4</li>
+    </ul>
+  </details>
+  
+  <details>
+    <summary><span class="sev notice">notice</span><span class="t">Meta description too short or too long</span><span class="c">1 page</span></summary>
+    <p class="why"><b>Why it matters:</b> Too short wastes the space; too long gets cut off.</p>
+    <p class="fix"><b>How to fix:</b> Aim for 70-160 characters.</p>
+    <ul class="urls"><li><b>http://localhost:8001/shop/decaf</b> · 6 characters</li>
+    </ul>
+  </details>
+  
+  <details>
+    <summary><span class="sev notice">notice</span><span class="t">No canonical tag</span><span class="c">1 page</span></summary>
+    <p class="why"><b>Why it matters:</b> Without it, URL variants (tracking parameters, http/https) can split ranking signals.</p>
+    <p class="fix"><b>How to fix:</b> Add &lt;link rel=&#34;canonical&#34;&gt; pointing to the page&#39;s preferred URL.</p>
+    <ul class="urls"><li><b>http://localhost:8001/blog/2019-christmas-hours</b></li>
+    </ul>
+  </details>
+  
+  <details>
+    <summary><span class="sev notice">notice</span><span class="t">No social sharing tags (Open Graph)</span><span class="c">1 page</span></summary>
+    <p class="why"><b>Why it matters:</b> Links shared on LinkedIn, Facebook or WhatsApp show no image or a poor title.</p>
+    <p class="fix"><b>How to fix:</b> Add og:title, og:description and og:image.</p>
+    <ul class="urls"><li><b>http://localhost:8001/blog/2019-christmas-hours</b></li>
+    </ul>
+  </details>
+  
+</div>
+
+<div class="panel">
+  <h2>Pages, worst first</h2>
+  <table>
+    <thead><tr><th>Page</th><th>Status</th><th>Issues</th><th style="width:160px">Score</th></tr></thead>
+    <tbody>
+    
+      <tr><td style="word-break:break-all">http://localhost:8001/blog/2019-christmas-hours</td><td class="n">200</td><td class="n">6</td>
+      <td><div style="display:flex;gap:8px;align-items:center"><div class="bar" style="flex:1"><span style="width:62%;background:var(--warn)"></span></div><span style="font-variant-numeric:tabular-nums;width:2.2em;text-align:right">62</span></div></td></tr>
+    
+      <tr><td style="word-break:break-all">http://localhost:8001/</td><td class="n">200</td><td class="n">3</td>
+      <td><div style="display:flex;gap:8px;align-items:center"><div class="bar" style="flex:1"><span style="width:80%;background:var(--good)"></span></div><span style="font-variant-numeric:tabular-nums;width:2.2em;text-align:right">80</span></div></td></tr>
+    
+      <tr><td style="word-break:break-all">http://localhost:8001/old-menu</td><td class="n">404</td><td class="n">1</td>
+      <td><div style="display:flex;gap:8px;align-items:center"><div class="bar" style="flex:1"><span style="width:85%;background:var(--good)"></span></div><span style="font-variant-numeric:tabular-nums;width:2.2em;text-align:right">85</span></div></td></tr>
+    
+      <tr><td style="word-break:break-all">http://localhost:8001/shop/house-blend</td><td class="n">200</td><td class="n">4</td>
+      <td><div style="display:flex;gap:8px;align-items:center"><div class="bar" style="flex:1"><span style="width:88%;background:var(--good)"></span></div><span style="font-variant-numeric:tabular-nums;width:2.2em;text-align:right">88</span></div></td></tr>
+    
+      <tr><td style="word-break:break-all">http://localhost:8001/about</td><td class="n">200</td><td class="n">3</td>
+      <td><div style="display:flex;gap:8px;align-items:center"><div class="bar" style="flex:1"><span style="width:89%;background:var(--good)"></span></div><span style="font-variant-numeric:tabular-nums;width:2.2em;text-align:right">89</span></div></td></tr>
+    
+      <tr><td style="word-break:break-all">http://localhost:8001/shop</td><td class="n">200</td><td class="n">2</td>
+      <td><div style="display:flex;gap:8px;align-items:center"><div class="bar" style="flex:1"><span style="width:90%;background:var(--good)"></span></div><span style="font-variant-numeric:tabular-nums;width:2.2em;text-align:right">90</span></div></td></tr>
+    
+      <tr><td style="word-break:break-all">http://localhost:8001/contact</td><td class="n">200</td><td class="n">3</td>
+      <td><div style="display:flex;gap:8px;align-items:center"><div class="bar" style="flex:1"><span style="width:93%;background:var(--good)"></span></div><span style="font-variant-numeric:tabular-nums;width:2.2em;text-align:right">93</span></div></td></tr>
+    
+      <tr><td style="word-break:break-all">http://localhost:8001/blog</td><td class="n">200</td><td class="n">2</td>
+      <td><div style="display:flex;gap:8px;align-items:center"><div class="bar" style="flex:1"><span style="width:94%;background:var(--good)"></span></div><span style="font-variant-numeric:tabular-nums;width:2.2em;text-align:right">94</span></div></td></tr>
+    
+      <tr><td style="word-break:break-all">http://localhost:8001/shop/decaf</td><td class="n">200</td><td class="n">2</td>
+      <td><div style="display:flex;gap:8px;align-items:center"><div class="bar" style="flex:1"><span style="width:94%;background:var(--good)"></span></div><span style="font-variant-numeric:tabular-nums;width:2.2em;text-align:right">94</span></div></td></tr>
+    
+      <tr><td style="word-break:break-all">http://localhost:8001/press</td><td class="n">200</td><td class="n">1</td>
+      <td><div style="display:flex;gap:8px;align-items:center"><div class="bar" style="flex:1"><span style="width:95%;background:var(--good)"></span></div><span style="font-variant-numeric:tabular-nums;width:2.2em;text-align:right">95</span></div></td></tr>
+    
+      <tr><td style="word-break:break-all">http://localhost:8001/subscriptions</td><td class="n">200</td><td class="n">1</td>
+      <td><div style="display:flex;gap:8px;align-items:center"><div class="bar" style="flex:1"><span style="width:95%;background:var(--good)"></span></div><span style="font-variant-numeric:tabular-nums;width:2.2em;text-align:right">95</span></div></td></tr>
+    
+      <tr><td style="word-break:break-all">http://localhost:8001/blog/brew-guide</td><td class="n">200</td><td class="n">0</td>
+      <td><div style="display:flex;gap:8px;align-items:center"><div class="bar" style="flex:1"><span style="width:100%;background:var(--good)"></span></div><span style="font-variant-numeric:tabular-nums;width:2.2em;text-align:right">100</span></div></td></tr>
+    
+    </tbody>
+  </table>
+</div>
+
+<footer>Made with <a href="https://github.com/Rishi-Nair/seo-audit-tool">seo-audit-tool</a>.</footer>
+</div></body></html>

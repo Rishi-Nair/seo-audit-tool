@@ -1,0 +1,29 @@
+severity,issue,url,detail,how_to_fix
+error,Links to a broken page,http://localhost:8001/,http://localhost:8001/old-menu,Update or remove the link.
+error,Page returns an error,http://localhost:8001/old-menu,HTTP 404,"Restore the page, or redirect (301) it to the closest live page and update links to it."
+error,Missing page title,http://localhost:8001/blog/2019-christmas-hours,,Add a unique <title> of 30-60 characters that names the page's topic and the brand.
+error,No H1 heading,http://localhost:8001/blog/2019-christmas-hours,,Add one H1 that matches the page's main topic.
+warning,Meta description used on more than one page,http://localhost:8001/,shared with 4 other page(s),Write a unique description per page.
+warning,Meta description used on more than one page,http://localhost:8001/shop,shared with 4 other page(s),Write a unique description per page.
+warning,Meta description used on more than one page,http://localhost:8001/blog,shared with 4 other page(s),Write a unique description per page.
+warning,Meta description used on more than one page,http://localhost:8001/about,shared with 4 other page(s),Write a unique description per page.
+warning,Meta description used on more than one page,http://localhost:8001/shop/house-blend,shared with 4 other page(s),Write a unique description per page.
+warning,Missing meta description,http://localhost:8001/contact,,Write a 70-160 character summary with a reason to click.
+warning,Missing meta description,http://localhost:8001/blog/2019-christmas-hours,,Write a 70-160 character summary with a reason to click.
+warning,Images without alt text,http://localhost:8001/shop,2 image(s),Describe each meaningful image in a short alt attribute.
+warning,Page is set to noindex,http://localhost:8001/subscriptions,,Remove the noindex tag if the page should get search traffic.
+warning,Not set up for mobile (no viewport tag),http://localhost:8001/about,,"Add <meta name=""viewport"" content=""width=device-width, initial-scale=1"">."
+warning,More than one H1 heading,http://localhost:8001/shop/house-blend,2 H1s,Keep one H1 and turn the others into H2s.
+warning,Title too long (over 60 characters),http://localhost:8001/shop/decaf,82 characters,Shorten it and put the main keyword first.
+warning,Redirect chain (more than one hop),http://localhost:8001/press,http://localhost:8001/press → http://localhost:8001/news → http://localhost:8001/about,Point the link straight at the final URL.
+warning,No sitemap.xml,http://localhost:8001/,,Generate a sitemap.xml and submit it in Google Search Console.
+notice,Title too short (under 30 characters),http://localhost:8001/blog,28 characters,Add the benefit or the brand name.
+notice,Title too short (under 30 characters),http://localhost:8001/shop/house-blend,11 characters,Add the benefit or the brand name.
+notice,Thin content (under 250 words),http://localhost:8001/contact,12 words,"Expand the page with useful detail, or merge it into a stronger page."
+notice,Thin content (under 250 words),http://localhost:8001/blog/2019-christmas-hours,8 words,"Expand the page with useful detail, or merge it into a stronger page."
+notice,No language declared,http://localhost:8001/about,,"Add lang=""en"" (or the right language) to the <html> tag."
+notice,Canonical points to a different URL,http://localhost:8001/contact,→ /,Check that this is deliberate.
+notice,Heading levels skipped (e.g. H2 to H4),http://localhost:8001/shop/house-blend,H2 → H4,Use heading levels in order.
+notice,Meta description too short or too long,http://localhost:8001/shop/decaf,6 characters,Aim for 70-160 characters.
+notice,No canonical tag,http://localhost:8001/blog/2019-christmas-hours,,"Add <link rel=""canonical""> pointing to the page's preferred URL."
+notice,No social sharing tags (Open Graph),http://localhost:8001/blog/2019-christmas-hours,,"Add og:title, og:description and og:image."
